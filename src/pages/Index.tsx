@@ -18,6 +18,26 @@ const Index = () => {
           </p>
         </section>
 
+        {/* Stats Section */}
+        <section className="mb-32 md:mb-40 grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+          <div>
+            <div className="font-display text-4xl md:text-5xl mb-2 tracking-tight">9+</div>
+            <p className="text-secondary text-sm tracking-wide">Years Experience</p>
+          </div>
+          <div>
+            <div className="font-display text-4xl md:text-5xl mb-2 tracking-tight">100+</div>
+            <p className="text-secondary text-sm tracking-wide">Projects Delivered</p>
+          </div>
+          <div>
+            <div className="font-display text-4xl md:text-5xl mb-2 tracking-tight">50+</div>
+            <p className="text-secondary text-sm tracking-wide">Global Clients</p>
+          </div>
+          <div>
+            <div className="font-display text-4xl md:text-5xl mb-2 tracking-tight">24/7</div>
+            <p className="text-secondary text-sm tracking-wide">Support</p>
+          </div>
+        </section>
+
         {/* Services Section */}
         <section className="mb-32 md:mb-40">
           <h2 className="font-display text-3xl md:text-4xl mb-12 tracking-tight">
@@ -31,13 +51,28 @@ const Index = () => {
             <div>
               <h3 className="text-primary mb-2 font-normal">Social Media Management</h3>
               <p className="text-secondary">
-                For ultra-high-net-worth individuals and elite brands.
+                Strategic content creation and audience engagement.
               </p>
             </div>
             <div>
               <h3 className="text-primary mb-2 font-normal">Strategic Promotion</h3>
               <p className="text-secondary">Quiet, effective, and lasting impact.</p>
             </div>
+          </div>
+        </section>
+
+        {/* Trusted By Section */}
+        <section className="mb-32 md:mb-40">
+          <h2 className="font-display text-3xl md:text-4xl mb-12 tracking-tight text-center">
+            Trusted By
+          </h2>
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-12 items-center justify-items-center">
+            <div className="text-muted text-xl font-light">Global Ventures</div>
+            <div className="text-muted text-xl font-light">Elite Brands</div>
+            <div className="text-muted text-xl font-light">Private Groups</div>
+            <div className="text-muted text-xl font-light">Tech Leaders</div>
+            <div className="text-muted text-xl font-light">Luxury Firms</div>
+            <div className="text-muted text-xl font-light">Innovators</div>
           </div>
         </section>
 
@@ -51,7 +86,7 @@ const Index = () => {
           </p>
           <a
             href="mailto:zaynrahmanonline@gmail.com"
-            className="text-lg md:text-xl text-primary hover:text-secondary transition-colors duration-300 underline decoration-1 underline-offset-4"
+            className="inline-block text-lg md:text-xl text-primary hover:text-secondary transition-all duration-300 px-8 py-4 border border-primary hover:bg-primary hover:text-primary-foreground"
           >
             zaynrahmanonline@gmail.com
           </a>
