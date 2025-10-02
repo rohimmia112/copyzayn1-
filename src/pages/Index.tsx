@@ -1,7 +1,12 @@
+import DubaiClock from "@/components/DubaiClock";
+
 const Index = () => {
   return (
     <main className="min-h-screen bg-background text-foreground fade-in">
       <div className="container mx-auto px-6 py-16 md:py-24 max-w-4xl">
+        
+        {/* Dubai Clock */}
+        <DubaiClock />
         
         {/* Hero Section */}
         <section className="mb-32 md:mb-40">
@@ -45,10 +50,10 @@ const Index = () => {
             When you're ready, we're here.
           </p>
           <a
-            href="mailto:contact@zayn.com"
+            href="mailto:zaynrahmanonline@gmail.com"
             className="text-lg md:text-xl text-primary hover:text-secondary transition-colors duration-300 underline decoration-1 underline-offset-4"
           >
-            contact@zayn.com
+            zaynrahmanonline@gmail.com
           </a>
         </section>
       </div>
