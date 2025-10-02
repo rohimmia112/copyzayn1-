@@ -17,13 +17,9 @@ const DubaiClock = () => {
   const formattedTime = format(dubaiTime, "HH:mm:ss");
 
   return (
-    <div className="mb-16">
-      <div className="text-muted text-sm tracking-widest uppercase mb-2">
-        Dubai Time
-      </div>
-      <div className="font-display text-4xl md:text-5xl tracking-tight font-light tabular-nums">
-        {formattedTime}
-      </div>
+    <div className="backdrop-blur-md bg-accent/30 border border-border px-6 py-3 text-sm flex-1">
+      <span className="text-secondary">Dubai: </span>
+      <span className="text-primary font-medium tabular-nums">{formattedTime}</span>
     </div>
   );
 };

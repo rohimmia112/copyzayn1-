@@ -1,12 +1,24 @@
 import DubaiClock from "@/components/DubaiClock";
+import ScrollProgress from "@/components/ScrollProgress";
+import WeatherWidget from "@/components/WeatherWidget";
+import MarketingQuote from "@/components/MarketingQuote";
+import VisitorCounter from "@/components/VisitorCounter";
 
 const Index = () => {
   return (
     <main className="min-h-screen bg-background text-foreground fade-in">
+      <ScrollProgress />
+      
       <div className="container mx-auto px-6 py-16 md:py-24 max-w-4xl">
         
-        {/* Dubai Clock */}
-        <DubaiClock />
+        {/* Top Widgets */}
+        <div className="flex flex-col md:flex-row gap-4 mb-12">
+          <DubaiClock />
+          <WeatherWidget />
+        </div>
+
+        {/* Marketing Quote */}
+        <MarketingQuote />
         
         {/* Hero Section */}
         <section className="mb-32 md:mb-40">
@@ -91,6 +103,9 @@ const Index = () => {
             zaynrahmanonline@gmail.com
           </a>
         </section>
+
+        {/* Visitor Counter */}
+        <VisitorCounter />
       </div>
     </main>
   );
